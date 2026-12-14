@@ -367,8 +367,8 @@ def print_policy_preview(policy):
 
 state_values = np.max(Q, axis=1)
 learned_policy = np.argmax(Q, axis=1)
-print("Name: NITHISH S")
-print("Reg no: 212224240105")
+print("Name: IRSHATH AHAMED N")
+print("Reg no: 212224110025")
 print("\nFinal Q-table (First 10 states preview):")
 print(np.round(Q[:10], 3))
 
@@ -378,8 +378,8 @@ print_policy_preview(learned_policy)
 # -------------------------------------------------
 # Plot Learning Curve
 # -------------------------------------------------
-print("\nName: NITHISH S")
-print("Reg no: 212224240105")
+print("\nName: IRSHATH AHAMED N")
+print("Reg no: 212224110025")
 window = 100
 
 moving_average = np.convolve(
